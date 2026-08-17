@@ -1,0 +1,21 @@
+def main():
+    print("--- Python Demo Script ---")
+    
+    # 1. Take user input
+    try:
+        num_items = int(input("How many items do you want to calculate squares for? "))
+    except ValueError:
+        print("Please enter a valid whole number.")
+        return
+
+    # 2. Use a list comprehension to generate data
+    numbers = list(range(1, num_items + 1))
+    squares = [num ** 2 for num in numbers]
+    
+    # 3. Print results using an f-string
+    print("\nResults:")
+    for num, sq in zip(numbers, squares):
+        print(f"The square of {num} is {sq}")
+
+if __name__ == "__main__":
+    main()
